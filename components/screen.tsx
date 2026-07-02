@@ -1,5 +1,4 @@
-import "./screen.css"
-import gsap from "gsap"
+
 function Wait() {
     return (
         <>
